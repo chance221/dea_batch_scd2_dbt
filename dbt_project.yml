@@ -34,3 +34,9 @@ models:
     # Config indicated by + and applies to all files under models/example/
     example:
       +materialized: view
+
+
+vars:
+   target_db: DEA_BATCH_SCD2
+   target_schema: RAW
+   stage_name: DEA_BATCH_SCD2.RAW.DEA_BATCH_SCD2_STAGE
